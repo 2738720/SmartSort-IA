@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller & Inno Setup (les binaires vont dans GitHub Releases)
+build/
+dist/
+Output_Installer/
+*.spec
+
+# Fichiers locaux utilisateur & tests
+Test_Downloads/
+config_agent.json
+historique_tri.json
+.vscode/
+.DS_Store
+Thumbs.db
