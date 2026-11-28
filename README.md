@@ -23,6 +23,8 @@
 
 **SmartSort IA** surveille automatiquement ton dossier *Téléchargements* (ou n'importe quel dossier Windows) et organise tes fichiers localement, sans connexion Internet ni envoi de données dans le cloud.
 
+![Interface SmartSort IA](assets/screenshot.png)
+
 ---
 
 ## Fonctionnalités
